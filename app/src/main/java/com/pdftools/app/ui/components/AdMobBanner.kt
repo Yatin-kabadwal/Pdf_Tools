@@ -11,7 +11,7 @@ import com.google.android.gms.ads.AdSize
 import com.google.android.gms.ads.AdView
 
 // Test ad unit ID — replace with real one before publishing
-const val BANNER_AD_UNIT_ID = "ca-app-pub-3940256099942544/6300978111"
+const val BANNER_AD_UNIT_ID = "ca-app-pub-5963680420417931/4971115131"
 
 @Composable
 fun BannerAd(modifier: Modifier = Modifier) {

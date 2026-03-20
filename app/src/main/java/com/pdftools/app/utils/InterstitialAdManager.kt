@@ -10,7 +10,7 @@ import com.google.android.gms.ads.interstitial.InterstitialAd
 import com.google.android.gms.ads.interstitial.InterstitialAdLoadCallback
 
 // Test ad unit ID — replace with real one before publishing
-const val INTERSTITIAL_AD_UNIT_ID = "ca-app-pub-3940256099942544/1033173712"
+const val INTERSTITIAL_AD_UNIT_ID = "ca-app-pub-5963680420417931/8452729992"
 
 object InterstitialAdManager {
 
